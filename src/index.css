@@ -1,0 +1,19 @@
+@import "tailwindcss";
+
+@keyframes modalFadeIn {
+    0% { opacity: 0; transform: translateY(-10px) scale(0.95); }
+    100% { opacity: 1; transform: translateY(0) scale(1); }
+}
+
+@keyframes modalFadeOut {
+    0% { opacity: 1; transform: translateY(0) scale(1); }
+    100% { opacity: 0; transform: translateY(-10px) scale(0.95); }
+}
+
+.animate-modal-in {
+    animation: modalFadeIn 0.25s ease-out forwards;
+}
+
+.animate-modal-out {
+    animation: modalFadeOut 0.2s ease-in forwards;
+}
